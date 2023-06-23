@@ -8,3 +8,4 @@ Integrantes del Proyecto Integrador:
 >Grosso Luisina, correo electrónico: luligrosso97@gmail.com, usuario github: Luisina97;
 >Ledesma Cristian Ezequiel, correo electrónico: cez27ledesma@gmail.com, usuario github: EzequielLedesma;
 >Moros Facundo, correo electrónico: @gmail.com, usuario github: 
+>Elias Oro, correo electrónico: greendaylife@hotmail.com, usuario github: EliasOro2030
