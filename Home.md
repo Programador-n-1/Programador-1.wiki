@@ -12,6 +12,4 @@ Integrantes del Proyecto Integrador:
 | Moros Facundo                  | @gmail.com                  | FacundoMoros     |
 | Oro Elias                      | greendaylife@hotmail.com    | EliasOro2030     |
 | Reyna Daniel                   | danielreyna1907@hotmail.com | Danitorey1907    |
-|                                |                             |                  |
-|                                |                             |                  |
-|                                |                             |                  |
+
